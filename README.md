@@ -29,4 +29,4 @@ Goals
 
 Connect With Me
 
-- LinkedIn: [Add your LinkedIn URL]
+- LinkedIn: https://www.linkedin.com/in/yasotha-a-308a16420
