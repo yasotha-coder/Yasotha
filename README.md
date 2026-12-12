@@ -61,19 +61,22 @@ Connect With Me
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yasotha-coder&layout=compact&theme=tokyonight)
 
 
-##  Featured Projects
 
-### 1. Hangman Game
-A beginner-friendly word guessing game developed using Python.
-[View Project](https://github.com/yasotha-coder/CodeAlpha_Hangman-Game)
+##  Prompt Engineering Journey
 
-### 2. Stock Portfolio Tracker
-A Python application that calculates stock investments and generates a portfolio report.
-[View Project](https://github.com/yasotha-coder/CodeAlpha_-Stock-Portfolio-Tracker-)
+Currently completing a 30-Day Prompt Engineering Challenge.
 
-### 3. Basic Chatbot
-A simple rule-based chatbot built using Python.
-[View Project](https://github.com/yasotha-coder/CodeAlpha_Basic-Chatbot)
+**What I'm learning:**
+- Prompt Engineering Fundamentals
+- Zero-shot, One-shot & Few-shot Prompting
+- Role-based Prompting
+- Contextual Prompting
+- Structured Output Generation
+- AI-assisted Programming
+- Prompt Evaluation and Optimization
 
----
+**Goal:** Become skilled at using AI effectively for academics, software development, research, and real-world problem-solving.
+
+📌 Progress: Day 8 / 30
+
 
