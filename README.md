@@ -54,8 +54,26 @@ Connect With Me
 - LinkedIn: https://www.linkedin.com/in/yasotha-a-308a16420
 
 
-## 📊 GitHub Statistics
+##  GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yasotha-coder&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yasotha-coder&layout=compact&theme=tokyonight)
+
+
+##  Featured Projects
+
+### 1. Hangman Game
+A beginner-friendly word guessing game developed using Python.
+[View Project](https://github.com/yasotha-coder/CodeAlpha_Hangman-Game)
+
+### 2. Stock Portfolio Tracker
+A Python application that calculates stock investments and generates a portfolio report.
+[View Project](https://github.com/yasotha-coder/CodeAlpha_-Stock-Portfolio-Tracker-)
+
+### 3. Basic Chatbot
+A simple rule-based chatbot built using Python.
+[View Project](https://github.com/yasotha-coder/CodeAlpha_Basic-Chatbot)
+
+---
+
