@@ -52,3 +52,10 @@ A simple rule-based chatbot that interacts with users through predefined respons
 Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/yasotha-a-308a16420
+
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yasotha-coder&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yasotha-coder&layout=compact&theme=tokyonight)
