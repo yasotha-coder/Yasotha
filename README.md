@@ -1,4 +1,5 @@
 ![Yasotha GitHub Banner](./assets/banner.pdf)
+
 Hi, I'm Yasotha! 
 
  Second-Year Information Technology Engineering Student
@@ -49,19 +50,6 @@ A simple rule-based chatbot that interacts with users through predefined respons
 
 🔗 "View Repository" (https://github.com/yasotha-coder/CodeAlpha_Basic-Chatbot)
 
-Connect With Me
-
-- LinkedIn: https://www.linkedin.com/in/yasotha-a-308a16420
-
-
-##  GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yasotha-coder&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yasotha-coder&layout=compact&theme=tokyonight)
-
-
-
 ##  Prompt Engineering Journey
 
 Currently completing a 30-Day Prompt Engineering Challenge.
@@ -78,5 +66,27 @@ Currently completing a 30-Day Prompt Engineering Challenge.
 **Goal:** Become skilled at using AI effectively for academics, software development, research, and real-world problem-solving.
 
 📌 Progress: Day 8 / 30
+
+
+
+##  Certifications & Learning
+
+- NPTEL – Joy of Computing using Python
+- NPTEL – Developing Soft Skills and Personality
+- CodeAlpha – Python Development Internship
+- Prompt Engineering – 30-Day Learning Challenge
+
+Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/yasotha-a-308a16420
+
+
+##  GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yasotha-coder&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yasotha-coder&layout=compact&theme=tokyonight)
+
+
 
 
