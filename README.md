@@ -1,3 +1,4 @@
+![Yasotha GitHub Banner](./assets/banner.png)
 Hi, I'm Yasotha! 
 
  Second-Year Information Technology Engineering Student
